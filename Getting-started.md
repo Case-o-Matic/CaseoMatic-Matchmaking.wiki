@@ -4,7 +4,9 @@
 At first grab the binaries (client + server) from here: <http://google.de/>
 
 Add the CaseoMaticMatchmakingClient.dll to your project and add its namespace.
-´using CaseoMaticMatchmakingClient´
+`
+using CaseoMaticMatchmakingClient
+`
 
 Then define some fields for you main class.
 `
